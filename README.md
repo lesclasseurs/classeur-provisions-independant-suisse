@@ -1,5 +1,7 @@
 # Classeur gratuit : provisions pour indépendant en Suisse (Excel)
 
+**[Télécharger le classeur (.xlsx)](https://github.com/lesclasseurs/classeur-provisions-independant-suisse/releases/latest/download/provisions-independant-suisse.xlsx)** (téléchargement direct, sans compte) · Excel, LibreOffice, Google Sheets.
+
 Tableur à ouvrir dans Excel, LibreOffice ou Google Sheets. À chaque encaissement, il sépare la TVA incluse et calcule la part à mettre de côté pour les cotisations sociales, les impôts et une réserve (par exemple le 3e pilier).
 
 - Fichier : [`provisions-independant-suisse.xlsx`](provisions-independant-suisse.xlsx) (« Download raw file » pour le télécharger)
